@@ -3,38 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#2d5a27">
 <title>MaryQi 愛 | Filosofía de vida, Movimiento y QiDance</title>
-<meta name="description" content="MaryQi es una filosofía de vida y práctica de movimiento. Une la fuerza física, la claridad mental y la energía universal – con música, danza y QiDance.">
+<meta name="description" content="MaryQi es una filosofía de vida y práctica de movimiento para la fuerza física, la claridad mental y la energía universal, con música, danza y QiDance.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#2d5a27">
 <link rel="canonical" href="https://maryqi.com/es/">
 
-<!-- Icons -->
+<!-- Sprachversionen (alle drei Versionen verweisen aufeinander) -->
+<link rel="alternate" hreflang="de" href="https://maryqi.com/">
+<link rel="alternate" hreflang="en" href="https://maryqi.com/en/">
+<link rel="alternate" hreflang="es" href="https://maryqi.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://maryqi.com/">
+
+<!-- Fonts: nur die im ersten Viewport genutzten Schnitte vorladen -->
+<link rel="preload" href="/fonts/playfair-display-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-<!-- Open Graph / Twitter -->
+<!-- Open Graph / Twitter (og-image.jpg: 1200x630) -->
 <meta property="og:site_name" content="MaryQi">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maryqi.com/es/">
 <meta property="og:title" content="MaryQi 愛 | Filosofía de vida, Movimiento y QiDance">
-<meta property="og:description" content="MaryQi une la fuerza física, la claridad mental y la energía universal – con música, danza y QiDance.">
+<meta property="og:description" content="MaryQi une la fuerza física, la claridad mental y la energía universal, con música, danza y QiDance.">
 <meta property="og:image" content="https://maryqi.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="MaryQi 愛 – Conexión. Sanación. Crecimiento.">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 
-<!-- Sprachversionen -->
-<link rel="alternate" hreflang="de" href="https://maryqi.com/">
-<link rel="alternate" hreflang="en" href="https://maryqi.com/en/">
-<link rel="alternate" hreflang="es" href="https://maryqi.com/es/">
-<link rel="alternate" hreflang="x-default" href="https://maryqi.com/">
-
-<!-- Preload Fonts -->
-<link rel="preload" href="/fonts/playfair-display-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
-
+<!--
+  TODO Entität: Sobald echte Daten vorliegen, unten bei "Organization" ergänzen:
+  "founder": { "@type": "Person", "name": "[HIER NAME EINFÜGEN]" },
+  "sameAs": ["[HIER SOCIAL-PROFIL-URL EINFÜGEN]"]
+  und bei "WebPage": "dateModified": "[HIER DATUM JJJJ-MM-TT EINFÜGEN]"
+-->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,29 +53,29 @@
       "name": "MaryQi",
       "alternateName": "MaryQi 愛",
       "url": "https://maryqi.com/",
-      "logo": "https://maryqi.com/logo.png",
+      "logo": { "@type": "ImageObject", "url": "https://maryqi.com/logo.png" },
       "email": "connect@maryqi.com",
-      "description": "MaryQi es una filosofía de vida y práctica para el desarrollo mental y físico."
+      "description": "MaryQi es una filosofía de vida y práctica para el desarrollo mental y físico.",
+      "knowsAbout": ["Filosofía de vida", "Atención plena", "Movimiento", "Música", "Danza", "QiDance"]
     },
     {
       "@type": "WebSite",
       "@id": "https://maryqi.com/#website",
-      "url": "https://maryqi.com/es/",
+      "url": "https://maryqi.com/",
       "name": "MaryQi",
-      "inLanguage": "es",
+      "inLanguage": ["de", "en", "es"],
       "publisher": { "@id": "https://maryqi.com/#org" }
     },
     {
-      "@type": "WebPage",
-      "@id": "https://maryqi.com/#webpage",
+      "@type": ["WebPage", "FAQPage"],
+      "@id": "https://maryqi.com/es/#webpage",
       "url": "https://maryqi.com/es/",
       "name": "MaryQi 愛 | Filosofía de vida, Movimiento y QiDance",
+      "description": "MaryQi es una filosofía de vida y práctica de movimiento para la fuerza física, la claridad mental y la energía universal, con música, danza y QiDance.",
       "inLanguage": "es",
       "isPartOf": { "@id": "https://maryqi.com/#website" },
-      "about": { "@id": "https://maryqi.com/#org" }
-    },
-    {
-      "@type": "FAQPage",
+      "about": { "@id": "https://maryqi.com/#org" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://maryqi.com/og-image.jpg", "width": 1200, "height": 630 },
       "mainEntity": [
         {
           "@type": "Question",
@@ -95,6 +103,9 @@
 @font-face{font-family:"Playfair Display";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/playfair-display-400-italic.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-400.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/inter-600.woff2) format("woff2")}
+/* Metrisch angepasste Fallbacks: weniger Layout-Shift beim Font-Wechsel */
+@font-face{font-family:"Inter Fallback";src:local("Arial"),local("ArialMT");ascent-override:90.44%;descent-override:22.52%;line-gap-override:0%;size-adjust:107.12%}
+@font-face{font-family:"Playfair Fallback";src:local("Georgia");ascent-override:106.72%;descent-override:24.76%;line-gap-override:0%;size-adjust:101.39%}
 
 :root{
   --bg-color:rgba(255,255,255,.88);
@@ -103,8 +114,8 @@
   --text-muted:#4d4d4d;
   --accent-color:#2d5a27;
   --accent-hover:#1e3d1a;
-  --font-display:"Playfair Display",Georgia,serif;
-  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-display:"Playfair Display","Playfair Fallback",Georgia,serif;
+  --font-body:"Inter","Inter Fallback",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --container-width:1000px;
   --radius:4px;
 }
@@ -115,19 +126,23 @@ body{
   line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden;
   display:flex;flex-direction:column;min-height:100vh;min-height:100svh;
 }
-h1,h2,h3{font-family:var(--font-display);color:var(--text-main);line-height:1.2}
-img{max-width:100%;height:auto}
-a,button{text-decoration:none;transition:all .3s ease}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;color:var(--text-main);line-height:1.2}
+a,button{text-decoration:none;transition:color .3s ease,background-color .3s ease,border-color .3s ease,transform .3s ease}
 :focus-visible{outline:3px solid var(--accent-color);outline-offset:3px}
-.cta-footer :focus-visible,.manifest-section :focus-visible{outline-color:#fff}
+.cta-footer :focus-visible{outline-color:#fff}
+/* Zweifarbiger Fokusring: auf hellem und dunklem Video sichtbar */
+.ctrl-btn:focus-visible,.manifest-btn:focus-visible{outline-color:#fff;outline-offset:0;box-shadow:0 0 0 6px var(--accent-color)}
 
 .skip-link{position:absolute;left:12px;top:-60px;z-index:2000;background:#fff;color:var(--text-main);padding:10px 16px;border-radius:var(--radius)}
 .skip-link:focus{top:12px}
 
+/* Hintergrund-Video */
 .video-background-wrapper{position:fixed;inset:0;z-index:-1;pointer-events:none;background:#e9ece7 url(/preview-image.jpg) center/cover no-repeat}
-#main-bg-video{width:100%;height:100%;object-fit:cover;filter:saturate(.9) brightness(.95) contrast(1.05)}
+#main-bg-video{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.9) brightness(.95) contrast(1.05)}
 
-.controls{position:fixed;bottom:20px;right:20px;z-index:1000;display:flex;gap:10px}
+/* Steuerungen: ohne JavaScript funktionslos, daher nur mit JS sichtbar */
+.controls{position:fixed;bottom:20px;right:20px;z-index:1000;display:none;gap:10px}
+.js .controls{display:flex}
 .ctrl-btn{
   background:rgba(255,255,255,.95);border:1px solid #1a1a1a;color:#1a1a1a;
   padding:12px 16px;min-height:44px;border-radius:var(--radius);cursor:pointer;
@@ -137,22 +152,24 @@ a,button{text-decoration:none;transition:all .3s ease}
 
 .container{max-width:var(--container-width);margin:0 auto;padding:0 24px;width:100%;position:relative;z-index:2}
 
-header{
+/* Header */
+.site-header{
   padding:14px 0;position:fixed;width:100%;top:0;z-index:100;
-  background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
   border-bottom:1px solid rgba(0,0,0,.05);
 }
-header .container{display:flex;justify-content:flex-end;align-items:center}
+.site-header .container{display:flex;justify-content:flex-end;align-items:center}
 .logo{
   font-family:var(--font-display);font-size:1.4rem;letter-spacing:1px;font-weight:600;
   color:var(--text-main);position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;
 }
 .kanji{color:var(--accent-color);margin-left:5px}
-.lang-switch{font-size:.85rem;font-weight:600;letter-spacing:1px;color:var(--text-muted);z-index:110}
+.lang-switch{font-size:.85rem;font-weight:600;letter-spacing:1px;color:var(--text-muted);white-space:nowrap}
 .lang-switch a{color:var(--text-muted);display:inline-block;padding:10px 8px;min-width:44px;text-align:center}
 .lang-switch a:hover{color:var(--accent-color)}
 .lang-switch [aria-current]{color:var(--accent-color);display:inline-block;padding:10px 8px}
 
+/* Hero: sofort sichtbar, nicht animiert (LCP) */
 .hero{
   min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;
   padding:140px 0 80px;background:linear-gradient(to bottom,rgba(255,255,255,.4),rgba(255,255,255,0));
@@ -160,47 +177,63 @@ header .container{display:flex;justify-content:flex-end;align-items:center}
 .hero-content{text-align:center;display:flex;flex-direction:column;gap:32px}
 .hero h1{font-size:4rem;letter-spacing:-1px;text-shadow:0 0 30px rgba(255,255,255,.95)}
 .hero .lead{
-  font-size:1.3rem;color:var(--text-main);max-width:720px;margin:0 auto;font-weight:500;line-height:1.6;
+  font-size:1.3rem;max-width:720px;margin:0 auto;line-height:1.6;
   text-shadow:0 0 15px #fff,0 0 10px rgba(255,255,255,.9);
 }
 
+/* Buttons */
 .btn{
   display:inline-flex;align-items:center;justify-content:center;padding:16px 38px;min-height:48px;
   background:var(--accent-color);color:#fff;font-size:.85rem;text-transform:uppercase;letter-spacing:1.5px;
-  font-weight:600;border-radius:var(--radius);box-shadow:0 4px 15px rgba(45,90,39,.15);cursor:pointer;line-height:1.2;border:none;
+  font-weight:600;border-radius:var(--radius);box-shadow:0 4px 15px rgba(45,90,39,.15);line-height:1.2;
 }
 .btn:hover{background:var(--accent-hover);transform:translateY(-2px)}
 .btn-outline{background:transparent;color:var(--text-main);border:1px solid var(--text-main);box-shadow:none}
 .btn-outline:hover{background:var(--text-main);color:#fff}
 
-.intro{padding:80px 0 20px;background:var(--bg-color);backdrop-filter:blur(5px);text-align:center}
-.intro p{max-width:680px;margin:0 auto;font-size:1.1rem;color:var(--text-main)}
-
-.pillars{padding:60px 0 120px;background:var(--bg-color);backdrop-filter:blur(5px)}
+/* Abschnittstitel */
 .section-title{text-align:center;font-size:2rem;margin-bottom:56px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px;text-align:center}
+.section-title--intro{margin-bottom:24px}
+.section-title--flow{font-size:1.6rem;margin-bottom:16px}
+.section-title--faq{font-size:1.8rem;margin-bottom:28px}
+
+/* Intro (Entitätsdefinition) */
+.intro{padding:80px 0 20px;background:var(--bg-color);text-align:center}
+.intro p{max-width:680px;margin:0 auto;font-size:1.1rem}
+
+/* Säulen */
+.pillars{padding:60px 0 120px;background:var(--bg-color)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px;text-align:center;list-style:none}
 .pillar-card{padding:20px}
-.pillar-card h3{font-size:1.6rem;margin-bottom:20px;display:inline-block}
+.pillar-card h3{font-size:1.6rem;margin-bottom:20px}
 .pillar-card h3::after{content:"";display:block;width:40px;height:2px;background:var(--accent-color);margin:15px auto 0}
 .pillar-card p{color:var(--text-muted)}
 
+/* Einblenden: nur mit JS aktiv, ohne JS bleibt alles sichtbar */
 .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
 .js .reveal.is-visible{opacity:1;transform:none}
 
-.quote-section{padding:120px 0;text-align:center;background:var(--bg-secondary);border-block:1px solid rgba(0,0,0,.06);backdrop-filter:blur(8px)}
-figure.quote{max-width:800px;margin:0 auto}
-blockquote{font-family:var(--font-display);font-size:2.2rem;font-style:italic;margin-bottom:30px;line-height:1.4}
-figcaption{font-size:.9rem;text-transform:uppercase;letter-spacing:2px;color:var(--accent-color);font-weight:600}
+/* Zitat */
+.quote-section{padding:120px 0;text-align:center;background:var(--bg-secondary);border-block:1px solid rgba(0,0,0,.06)}
+.quote{max-width:800px;margin:0 auto}
+.quote blockquote{font-family:var(--font-display);font-size:2.2rem;font-style:italic;margin-bottom:30px;line-height:1.4}
+.quote figcaption{font-size:.9rem;text-transform:uppercase;letter-spacing:2px;color:var(--accent-color);font-weight:600}
 
-.praxis{padding:100px 0;background:rgba(255,255,255,.92);backdrop-filter:blur(5px);text-align:center}
+/* Flow */
+.praxis{padding:100px 0;background:var(--bg-secondary);text-align:center}
 .praxis p{margin-bottom:25px;color:var(--text-muted);font-style:italic}
 
-.faq{padding:90px 0;background:var(--bg-color);backdrop-filter:blur(5px)}
+/* FAQ */
+.faq{padding:90px 0;background:var(--bg-color)}
 .faq .container{max-width:760px}
 .faq details{border-bottom:1px solid rgba(0,0,0,.12);padding:18px 0}
-.faq summary{cursor:pointer;font-weight:600;list-style-position:outside;min-height:44px;display:flex;align-items:center}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:1.5rem;font-weight:400;line-height:1;color:var(--accent-color)}
+.faq details[open] summary::after{content:"–"}
 .faq details p{margin-top:10px;color:var(--text-muted)}
 
+/* Manifest */
 .manifest-section{padding:60px 0 100px;text-align:center}
 .manifest-btn{
   display:inline-block;padding:15px 40px;border:1px solid #fff;color:#fff;background:rgba(15,17,15,.85);
@@ -208,17 +241,16 @@ figcaption{font-size:.9rem;text-transform:uppercase;letter-spacing:2px;color:var
 }
 .manifest-btn:hover{background:#fff;color:#000}
 
-.cta-footer{background:rgba(15,17,15,.96);backdrop-filter:blur(10px);color:#fff;padding:100px 0 60px;text-align:center;margin-top:auto}
+/* Footer */
+.cta-footer{background:rgba(15,17,15,.96);color:#fff;padding:100px 0 60px;text-align:center;margin-top:auto}
 .cta-footer h2{font-size:2.5rem;margin-bottom:24px;color:#fff}
 .btn-light{color:#fff;border-color:rgba(255,255,255,.6)}
 .btn-light:hover{background:#fff;color:#111}
 .footer-email{display:inline-block;margin:36px 0 15px;color:#c4c4c4;font-size:1rem;padding:8px}
 .footer-email:hover{color:#fff;text-decoration:underline}
-.footer-note{font-size:.85rem;color:#b8b8b8;letter-spacing:1px;line-height:1.7;margin-bottom:30px}
-.footer-note a{color:#c4c4c4}
-.footer-note a:hover{color:#fff}
+.footer-note{font-size:.85rem;color:#b8b8b8;letter-spacing:1px;margin-bottom:30px}
 .legal-disclaimer{
-  font-size:.85rem;color:rgba(255,255,255,.78);max-width:800px;margin:40px auto 20px;line-height:1.7;
+  font-size:.85rem;color:rgba(255,255,255,.78);max-width:800px;margin:40px auto 20px;
   border-top:1px solid rgba(255,255,255,.15);padding-top:20px;
 }
 .footer-links{margin-top:30px;font-size:.9rem}
@@ -234,94 +266,106 @@ figcaption{font-size:.9rem;text-transform:uppercase;letter-spacing:2px;color:var
   .hero .lead{font-size:1.1rem}
   .btn{width:100%;max-width:300px}
   .quote-section{padding:80px 0}
-  blockquote{font-size:1.5rem}
+  .quote blockquote{font-size:1.5rem}
   .praxis{padding:60px 0}
-  .cta-footer{padding:80px 0 40px}
+  .cta-footer{padding:80px 0 130px} /* Platz für die fixierten Steuerungen */
   .cta-footer h2{font-size:2rem}
   .controls{bottom:12px;right:12px;flex-direction:column}
+}
+@media (max-width:600px){
+  /* Logo links, damit es den Sprachumschalter nicht überdeckt */
+  .site-header .container{justify-content:space-between}
+  .logo{position:static;transform:none}
+}
+@media (max-width:360px){
+  .hero h1{font-size:2.1rem}
+  .logo{font-size:1.2rem}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
   .js .reveal{opacity:1;transform:none}
 }
+@media print{
+  .controls,.video-background-wrapper{display:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
 </style>
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
 <a class="skip-link" href="#content">Saltar al contenido</a>
 
+<!-- Videoquelle wird per JS erst nach dem Laden der Seite gesetzt (data-src) -->
 <div class="video-background-wrapper" aria-hidden="true">
-  <video id="main-bg-video" autoplay muted loop playsinline preload="metadata" poster="/preview-image.jpg" tabindex="-1">
-    <source src="/nature-video.mp4" type="video/mp4">
-  </video>
+  <video id="main-bg-video" muted loop playsinline preload="none" poster="/preview-image.jpg" data-src="/nature-video.mp4" tabindex="-1"></video>
 </div>
 
-<audio id="bg-music" loop preload="none">
-  <source src="/nature-sound.mp3" type="audio/mpeg">
-</audio>
+<audio id="bg-music" loop preload="none" src="/nature-sound.mp3"></audio>
 
-<div class="controls">
-  <button type="button" id="video-toggle" class="ctrl-btn" aria-pressed="false">
-    <span aria-hidden="true">⏸</span> <span class="label">Pausar vídeo</span>
+<div class="controls" role="group" aria-label="Vídeo y sonido">
+  <button type="button" id="video-toggle" class="ctrl-btn">
+    <span class="icon" aria-hidden="true">▶</span> <span class="label">Reproducir vídeo</span>
   </button>
-  <button type="button" id="sound-toggle" class="ctrl-btn" aria-pressed="false">
+  <button type="button" id="sound-toggle" class="ctrl-btn">
     <span class="icon" aria-hidden="true">🔊</span> <span class="label">Activar sonido</span>
   </button>
 </div>
 
-<header>
+<header class="site-header">
   <div class="container">
-    <a class="logo" href="/es/" aria-label="MaryQi – Inicio">MaryQi<span class="kanji" lang="ja">愛</span></a>
+    <a class="logo" href="/es/" aria-label="MaryQi愛 – Inicio">MaryQi<span class="kanji" lang="ja">愛</span></a>
     <nav class="lang-switch" aria-label="Idioma">
-      <a href="/" hreflang="de" lang="de">DE</a><span aria-hidden="true"> | </span><a href="/en/" hreflang="en" lang="en">EN</a><span aria-hidden="true"> | </span><span aria-current="true">ES</span>
+      <a href="/" hreflang="de" lang="de" aria-label="DE – Deutsch">DE</a><span aria-hidden="true"> | </span><a href="/en/" hreflang="en" lang="en" aria-label="EN – English">EN</a><span aria-hidden="true"> | </span><span aria-current="true">ES</span>
     </nav>
   </div>
 </header>
 
-<main id="content">
+<main id="content" tabindex="-1">
   <section class="hero" aria-labelledby="hero-title">
     <div class="container hero-content">
-      <h1 id="hero-title">Conexión. Sanación.<br>Crecimiento.</h1>
-      <p class="lead">MaryQi es práctica vivida.<br>Une la fuerza física, la claridad mental y la energía universal.</p>
+      <h1 id="hero-title">Conexión. Sanación. <br>Crecimiento.</h1>
+      <p class="lead">MaryQi es práctica vivida. <br>Une la fuerza física, la claridad mental y la energía universal.</p>
     </div>
   </section>
 
   <section class="intro" aria-labelledby="intro-title">
     <div class="container">
-      <h2 id="intro-title" class="section-title" style="margin-bottom:24px">¿Qué es MaryQi?</h2>
-      <p><strong>MaryQi</strong> une el cuerpo, la mente y el corazón en una filosofía de vida vivida. Combina la sabiduría atemporal, la atención plena y la disciplina práctica en un camino de libertad interior.</p>
+      <h2 id="intro-title" class="section-title section-title--intro">¿Qué es MaryQi?</h2>
+      <!-- TODO: [HIER GRÜNDER/IN, ORT, ANGEBOTE UND ZIELGRUPPE EINFÜGEN] -->
+      <p><strong>MaryQi</strong> es una filosofía de vida y práctica para el desarrollo mental y físico. Une el cuerpo, la mente y el corazón, y combina la sabiduría atemporal, la atención plena y la disciplina práctica en un camino de libertad interior.</p>
+    </div>
   </section>
 
   <section class="pillars" aria-labelledby="pillars-title">
     <div class="container">
       <h2 id="pillars-title" class="section-title">Los cuatro pilares</h2>
-      <div class="grid reveal">
-        <article class="pillar-card">
+      <ul class="grid reveal" role="list">
+        <li class="pillar-card">
           <h3>Conexión</h3>
           <p>La conexión más profunda es nuestra naturaleza: superamos la ilusión de la separación y volvemos a la unidad de cuerpo, mente y corazón.</p>
-        </article>
-        <article class="pillar-card">
+        </li>
+        <li class="pillar-card">
           <h3>Sanación</h3>
           <p>La sanación es el valor de la verdad: nos liberamos a través del silencio y creamos espacio para la fuerza primigenia.</p>
-        </article>
-        <article class="pillar-card">
+        </li>
+        <li class="pillar-card">
           <h3>Crecimiento</h3>
           <p>La educación es despliegue: el cuerpo, el carácter y el intelecto se cultivan, pasando del conocimiento puro a la verdadera sabiduría.</p>
-        </article>
-        <article class="pillar-card">
+        </li>
+        <li class="pillar-card">
           <h3>Práctica</h3>
           <p>La filosofía se convierte en acción: mediante el control consciente de la acción, la sustancia y el cielo y la tierra, el conocimiento se transforma en libertad tangible.</p>
-        </article>
-      </div>
+        </li>
+      </ul>
     </div>
   </section>
 
   <section class="quote-section" aria-label="Pensamiento guía">
     <div class="container">
       <figure class="quote">
-        <blockquote><p>„Dondequiera que estés,<br>sé completamente allí.“</p></blockquote>
+        <blockquote><p>«Dondequiera que estés, <br>está allí por completo».</p></blockquote>
         <figcaption>— MaryQi</figcaption>
       </figure>
     </div>
@@ -329,7 +373,7 @@ figcaption{font-size:.9rem;text-transform:uppercase;letter-spacing:2px;color:var
 
   <section class="praxis" aria-labelledby="flow-title">
     <div class="container">
-      <h2 id="flow-title" class="section-title" style="font-size:1.6rem;margin-bottom:16px">MaryQi Flow</h2>
+      <h2 id="flow-title" class="section-title section-title--flow">MaryQi Flow</h2>
       <p>Expresión a través de la música, la danza y el QiDance.</p>
       <a href="/flow-es/" class="btn btn-outline">Ir a MaryQi Flow</a>
     </div>
@@ -337,7 +381,7 @@ figcaption{font-size:.9rem;text-transform:uppercase;letter-spacing:2px;color:var
 
   <section class="faq" aria-labelledby="faq-title">
     <div class="container">
-      <h2 id="faq-title" class="section-title" style="font-size:1.8rem;margin-bottom:28px">Preguntas frecuentes</h2>
+      <h2 id="faq-title" class="section-title section-title--faq">Preguntas frecuentes</h2>
       <details>
         <summary>¿Qué es MaryQi?</summary>
         <p>MaryQi es una filosofía de vida y práctica para el desarrollo mental y físico. Une la fuerza física, la claridad mental y la energía universal.</p>
@@ -383,59 +427,71 @@ figcaption{font-size:.9rem;text-transform:uppercase;letter-spacing:2px;color:var
 
 <script>
 (function () {
+  'use strict';
+
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var saveData = navigator.connection && navigator.connection.saveData;
+  var saveData = Boolean(navigator.connection && navigator.connection.saveData);
 
-  var video = document.getElementById('main-bg-video');
-  var vBtn = document.getElementById('video-toggle');
-  var vLabel = vBtn.querySelector('.label');
-  var vIcon = vBtn.querySelector('span');
-  function setVideoUi(paused) {
-    vBtn.setAttribute('aria-pressed', String(paused));
-    vLabel.textContent = paused ? 'Reproducir vídeo' : 'Pausar vídeo';
-    vIcon.textContent = paused ? '▶' : '⏸';
-  }
-  if (reduceMotion || saveData) {
-    video.removeAttribute('autoplay');
-    video.pause();
-    video.preload = 'none';
-    setVideoUi(true);
-  }
-  vBtn.addEventListener('click', function () {
-    if (video.paused) { video.preload = 'auto'; video.play().catch(function () {}); setVideoUi(false); }
-    else { video.pause(); setVideoUi(true); }
-  });
-
-  var music = document.getElementById('bg-music');
-  var sBtn = document.getElementById('sound-toggle');
-  var sLabel = sBtn.querySelector('.label');
-  var sIcon = sBtn.querySelector('.icon');
-  sBtn.addEventListener('click', function () {
-    if (music.paused) {
-      music.play().then(function () {
-        sBtn.setAttribute('aria-pressed', 'true');
-        sLabel.textContent = 'Desactivar sonido';
-        sIcon.textContent = '🔇';
-      }).catch(function (err) { console.warn('Reproducción de audio bloqueada.', err); });
-    } else {
-      music.pause();
-      sBtn.setAttribute('aria-pressed', 'false');
-      sLabel.textContent = 'Activar sonido';
-      sIcon.textContent = '🔊';
+  /* Beschriftung folgt dem tatsächlichen Medienstatus, auch wenn der Browser Autoplay blockiert */
+  function bindToggle(media, button, ui, play) {
+    var icon = button.querySelector('.icon');
+    var label = button.querySelector('.label');
+    function render() {
+      var state = media.paused ? ui.paused : ui.playing;
+      icon.textContent = state.icon;
+      label.textContent = state.label;
     }
-  });
-
-  var items = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window) || reduceMotion) {
-    items.forEach(function (el) { el.classList.add('is-visible'); });
-    return;
-  }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+    media.addEventListener('play', render);
+    media.addEventListener('pause', render);
+    button.addEventListener('click', function () {
+      if (media.paused) { play(); } else { media.pause(); }
     });
-  }, { rootMargin: '0px 0px -15% 0px' });
-  items.forEach(function (el) { io.observe(el); });
+    render();
+  }
+
+  function safePlay(media) {
+    var result = media.play();
+    if (result) { result.catch(function () { /* Autoplay blockiert oder Datei fehlt */ }); }
+  }
+
+  /* Einblenden */
+  var items = document.querySelectorAll('.reveal');
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('is-visible'); });
+  } else {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -15% 0px' });
+    items.forEach(function (el) { observer.observe(el); });
+  }
+
+  /* Video: startet nach dem Laden der Seite, bei Bewegungsreduktion/Datensparmodus nur per Klick */
+  var video = document.getElementById('main-bg-video');
+  function playVideo() {
+    if (!video.getAttribute('src')) { video.src = video.dataset.src; }
+    safePlay(video);
+  }
+  bindToggle(video, document.getElementById('video-toggle'), {
+    paused: { icon: '▶', label: 'Reproducir vídeo' },
+    playing: { icon: '⏸', label: 'Pausar vídeo' }
+  }, playVideo);
+  if (!reduceMotion && !saveData) {
+    window.addEventListener('load', function () {
+      if (!video.getAttribute('src')) { playVideo(); }
+    });
+  }
+
+  /* Sound: nur per Klick */
+  var music = document.getElementById('bg-music');
+  bindToggle(music, document.getElementById('sound-toggle'), {
+    paused: { icon: '🔊', label: 'Activar sonido' },
+    playing: { icon: '🔇', label: 'Desactivar sonido' }
+  }, function () { safePlay(music); });
 })();
 </script>
 </body>
